@@ -1,0 +1,29 @@
+# --- Core ---
+mcp-server>=1.0.0        # MCP server runtime
+pydantic>=2.7.0          # Schemas for MCP tools + validation
+
+# --- Database + Storage ---
+psycopg2-binary>=2.9.9   # Postgres driver
+redis>=5.0.1             # Redis sessions & rate limiting
+minio>=7.2.4             # S3-compatible object storage
+
+# --- Image Pipeline ---
+Pillow>=10.3.0           # Image decoding/encoding
+python-magic>=0.4.27     # File type detection
+opencv-python>=4.10.0.84 # Optional image processing
+numpy>=1.26.4            # Required for image ops
+
+# --- Security ---
+bcrypt>=4.1.3            # Password hashing
+python-jose>=3.3.0       # JWT tokens
+
+# --- Search + Embeddings (optional but recommended) ---
+sentence-transformers>=2.7.0  # Embeddings for search & recommendations
+faiss-cpu>=1.7.4               # Local vector search (fallback)
+
+# --- Utilities ---
+python-dotenv>=1.0.1      # Environment variable management
+loguru>=0.7.2             # Clean production logging
+
+# --- Optional: malware scanning integration ---
+pyclamd>=0.4.0            # ClamAV bindings
